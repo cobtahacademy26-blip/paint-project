@@ -120,7 +120,8 @@ body {
 }
 #div2 {
     background: linear-gradient(to top, #000000, rgba(0, 0, 0, 0)),
-        url("https://media.base44.com/images/public/6a68c7f8481b363e794b23b3/3d6ce490b_generated_3b7e9b12.png");
+        url('PhotoCollage_1790662787056.jpg');
+    background-size: 100%
 }
 #div3 {
     background: linear-gradient(to top, #000000, rgba(0, 0, 0, 0)),
