@@ -261,3 +261,50 @@ footer {
         justify-content: center;
     }
 }
+#foto1{
+    background-image: url(2.png);
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    
+        
+}#foto2{
+    background-image: url(1000062106.png);
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: flex-end;
+    
+}
+#foto3{
+    background-image: url(PhotoCollage_1790662787056.jpg);
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: flex-end;
+}
+.advantages{
+    display: flex;
+    height: 70vh;
+}
+.advantagesFoto{
+    width: 50%;
+    display: flex;
+    
+}
+.advantagesDescription{
+    width: 50%;
+}
+.fotoDiv{
+    width: 50%;
+    height: 100%;
+    
+}
+.advantagesFoto h2{
+    margin: 0;
+    color: white;
+}
+.advantagesDescription h3{
+    color: #f1c807
+}
