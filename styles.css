@@ -284,27 +284,399 @@ footer {
     display: flex;
     align-items: flex-end;
 }
-.advantages{
+
+/* ADVANTAGES SECTION */
+
+.advantages {
     display: flex;
-    height: 70vh;
-}
-.advantagesFoto{
-    width: 50%;
-    display: flex;
-    
-}
-.advantagesDescription{
-    width: 50%;
-}
-.fotoDiv{
-    width: 50%;
-    height: 100%;
-    
-}
-.advantagesFoto h2{
-    margin: 0;
+    min-height: 75vh;
+    background: #000;
     color: white;
+    border-bottom: 1px solid rgba(88, 88, 88, 0.3);
 }
-.advantagesDescription h3{
-    color: #f1c807
+
+.advantagesFoto {
+    width: 50%;
+    min-height: 75vh;
+    display: flex;
+    overflow: hidden;
+}
+
+.fotoDiv {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    min-height: 75vh;
+}
+
+#foto1 {
+    background-image:
+        linear-gradient(to top, #000, transparent 45%),
+        url("2.png");
+    width: 50%;
+    min-height: 75vh;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    background-position: center;
+}
+
+#foto2 {
+    background-image:
+        linear-gradient(to top, #000, transparent 45%),
+        url("1000062106.png");
+    width: 100%;
+    height: 50%;
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    background-position: center;
+}
+
+#foto3 {
+    background-image:
+        linear-gradient(to top, #000, transparent 45%),
+        url("PhotoCollage_1790662787056.jpg");
+    width: 100%;
+    height: 50%;
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    background-position: center;
+}
+
+.advantagesFoto h2 {
+    margin: 0;
+    padding: 20px;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.advantagesDescription {
+    width: 50%;
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.advantagesDescription h3 {
+    color: #f1c807;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0 0 30px;
+}
+
+.advantagesDescription h2 {
+    font-size: 4.5rem;
+    line-height: 0.95;
+    font-weight: 400;
+    margin: 0;
+}
+
+.advantagesDescription > p {
+    color: #aaa;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin-top: 30px;
+}
+
+.advantagesDescription ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.advantagesDescription li {
+    color: #ddd;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    font-size: 0.95rem;
+}
+
+.advantagesDescription li::before {
+    content: "+";
+    color: #f1c807;
+    margin-right: 12px;
+    font-size: 1.2rem;
+}
+
+.advantagesDescription p:last-child {
+    color: #f1c807;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+}
+
+/* ADAPTIVE */
+
+
+/* =========================
+   MOBILE VERSION
+========================= */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 15px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .div1nav {
+        width: 100%;
+        justify-content: space-around;
+        font-size: 1rem;
+        gap: 10px;
+    }
+
+    .button {
+        font-size: 1rem;
+        padding: 12px 25px;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    /* HERO */
+    .hero {
+        height: 65vh;
+        min-height: 400px;
+        padding: 20px;
+        background-position: center;
+        box-sizing: border-box;
+    }
+
+    .hero h1 {
+        font-size: clamp(3.5rem, 13vw, 6rem);
+        line-height: 0.95;
+    }
+
+    /* SERVICES */
+    .sectionServices h2 {
+        font-size: 3.5rem;
+        padding: 35px 20px;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+
+    .services div {
+        width: 100%;
+        min-height: 75vh;
+        padding: 25px;
+        box-sizing: border-box;
+        justify-content: flex-end;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .services div h3 {
+        font-size: 2.5rem;
+    }
+
+    .serviceDescription {
+        font-size: 1rem;
+    }
+
+    .services div ul {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+    .materials {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+    }
+
+    .services div a {
+        font-size: 0.9rem;
+    }
+
+    /* ADVANTAGES */
+    .advantages {
+        flex-direction: column;
+        height: auto;
+        min-height: auto;
+    }
+
+    .advantagesFoto {
+        width: 100%;
+        height: 55vh;
+        min-height: 350px;
+    }
+
+    #foto1 {
+        width: 50%;
+        min-height: 0;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .fotoDiv {
+        width: 50%;
+        height: 100%;
+        min-height: 0;
+    }
+
+    #foto2,
+    #foto3 {
+        width: 100%;
+        height: 50%;
+        min-height: 0;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .advantagesFoto h2 {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    .advantagesDescription {
+        width: 100%;
+        padding: 40px 25px;
+    }
+
+    .advantagesDescription h3 {
+        font-size: 0.85rem;
+        margin-bottom: 20px;
+    }
+
+    .advantagesDescription h2 {
+        font-size: clamp(2.3rem, 9vw, 3.5rem);
+    }
+
+    .advantagesDescription > p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    .advantagesDescription li {
+        font-size: 0.9rem;
+        padding: 13px 0;
+    }
+
+    /* CATALOG */
+    .mainCard {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .card {
+        width: auto;
+        min-height: 40vh;
+        padding: 15px;
+        box-sizing: border-box;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .archive {
+        font-size: 0.7rem;
+    }
+
+    .nameCard {
+        font-size: 1.1rem;
+    }
+
+    .cardDescription {
+        font-size: 0.7rem;
+        line-height: 1.5;
+    }
+
+    /* SOCIAL */
+    .social {
+        padding: 10px;
+        font-size: 1.1rem;
+    }
+
+    .social a {
+        width: calc(50% - 22px);
+        padding: 15px 10px;
+        text-align: center;
+    }
+
+    .social p {
+        margin: 10px 0;
+    }
+
+    /* CONTACTS */
+    .contacts {
+        flex-direction: column;
+        font-size: 0.9rem;
+    }
+
+    .contacts a {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .contacts p {
+        justify-content: flex-start;
+        gap: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .contacts img {
+        width: 20px;
+        height: 20px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 400px) {
+
+    .div1nav {
+        font-size: 0.85rem;
+    }
+
+    .hero h1 {
+        font-size: 3.3rem;
+    }
+
+    .sectionServices h2 {
+        font-size: 2.8rem;
+    }
+
+    .services div h3 {
+        font-size: 2rem;
+    }
+
+    .advantagesFoto {
+        height: 42vh;
+    }
+
+    .advantagesFoto h2 {
+        font-size: 0.75rem;
+    }
+
+    .advantagesDescription h2 {
+        font-size: 2.2rem;
+    }
+
+    .mainCard {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: 45vh;
+    }
+
+    .social {
+        font-size: 0.9rem;
+    }
 }
